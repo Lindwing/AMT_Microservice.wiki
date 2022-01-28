@@ -1,1 +1,0 @@
-Il faut l'ajouter dans la DB via PhpMyAdmin. On peux facillement update un compte en admin avec `UPDATE `user` SET `role` = 'admin' WHERE `user`.`id` = 1; `
